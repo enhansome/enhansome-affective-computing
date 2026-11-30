@@ -19,7 +19,7 @@
             "open_issues": 53,
             "owner": "oarriaga",
             "repo": "face_classification",
-            "stars": 5733,
+            "stars": 5732,
             "topics": []
           },
           "first_seen": "2026-08-28T05:25:15.862Z"
@@ -288,7 +288,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:05:32.473Z",
+    "last_updated": "2026-11-30T02:43:08.723Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome affective computing 🤖❤️ papers, software, open-source projects, and resources",
